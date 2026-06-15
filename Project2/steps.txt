@@ -1,0 +1,20 @@
+In python2 folder
+
+# 1. Create a virtual environment
+python -m venv venv
+
+# 2. Activate it
+# On Windows:
+venv\Scripts\activate
+
+# 3. Install FastAPI and Uvicorn
+pip install fastapi uvicorn
+
+#4.To run
+uvicorn main:app --reload
+
+#5.To see
+ctrl+click on link
+add /docs for documentation
+
+python populate_db.py
